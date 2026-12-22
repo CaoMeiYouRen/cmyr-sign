@@ -19,6 +19,7 @@ jobs:
           node-version: "lts/*"
       - run: pnpm install --frozen-lockfile
       - run: pnpm run lint
+      - run: pnpm run typecheck
       - run: pnpm run build
       - run: pnpm run test
       - run: pnpm run test:cov
