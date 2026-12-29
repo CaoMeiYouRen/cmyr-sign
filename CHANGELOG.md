@@ -1,5 +1,12 @@
 # cmyr-sign
 
+## [1.1.4](https://github.com/CaoMeiYouRen/cmyr-sign/compare/v1.1.3...v1.1.4) (2026-12-29)
+
+
+### 🐛 Bug 修复
+
+* **types:** 适配 TypeScript 6 配置并补齐 typecheck 门禁 ([4cddbe9](https://github.com/CaoMeiYouRen/cmyr-sign/commit/4cddbe9))
+
 ## [1.1.3](https://github.com/CaoMeiYouRen/cmyr-sign/compare/v1.1.2...v1.1.3) (2026-03-03)
 
 
